@@ -27,7 +27,7 @@
 }:
 
 let
-  version = "2.1.334";
+  version = "2.1.336";
 
   # Platform mapping for native binaries (Nix system -> Anthropic platform)
   platformMap = {
@@ -41,10 +41,10 @@ let
 
   # Native binary hashes per platform
   nativeHashes = {
-    "darwin-arm64" = "0z8jd9psrlsprbgwdap4cy7srmcax311df55w5ygzrlj0r8hyh4r";
-    "darwin-x64" = "188992f4dnjnyn02pdhqkgrs0nc0dkvs8klmj4hj4nkmsrknsma3";
-    "linux-x64" = "01bv8vqck66zy9cdhs7h8sh6zlmw4wxvbba5076miip0rid9py1q";
-    "linux-arm64" = "1yddjmy0yxm9bhlc29pdnpf2hch94g3vg8qbhbcja5gn8fp00p51";
+    "darwin-arm64" = "0wkpwj2xdgjgj1ayr6xn4kfy79w5fmhivmg6g7npnk3bx8rd3xsz";
+    "darwin-x64" = "07wsink3lqiipgf64nhbm2446zgqr9hp3a627lzs7xj34ymjzyvh";
+    "linux-x64" = "1ni63yi7m1675ssd5ixirlkwjla1f2in2lrpaag7kqmwblb08d2x";
+    "linux-arm64" = "0rqjmpx9l6axar5y9d6mgd3gd7a4hfkmw0a3isbbry4r8w67l82v";
   };
 
   # Native binary URL
@@ -62,7 +62,7 @@ let
   claudeCodeTarball = if runtime != "native" then
     fetchurl {
       url = "https://registry.npmjs.org/@anthropic-ai/claude-code/-/claude-code-${version}.tgz";
-      sha256 = "1k242l4p12mgj9cmq9gmy13zxb3nagjalg1240hcgs1m6igar351";
+      sha256 = "1xx1gmhv07s88w024qvldaxch36kz82gvv7vn828vv74r0i1pz86";
     }
   else null;
 
